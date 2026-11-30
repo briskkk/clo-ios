@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Xcode user state (per-machine, not source)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Build output
+build/
+DerivedData/
+
+# Generated screenshots (playwright tooling output)
+shots/
+shots-prod/
+shots-v12/
+
+# Swift Package Manager
+.build/
+.swiftpm/
